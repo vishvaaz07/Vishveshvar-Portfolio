@@ -1,0 +1,7 @@
+{
+  "name": "Vishveshvar Portfolio",
+  "description": "A modern, minimal, and professional portfolio for Vishveshvar, an aspiring software developer.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
